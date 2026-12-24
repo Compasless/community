@@ -1,0 +1,11 @@
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What is it?", description: "Pictures first, if you've got them." }
+    validations: { required: true }
+  - type: textarea
+    id: number
+    attributes: { label: "Any numbers?", description: "Say where each one came from: bench, simulation or water, and how many times." }
+  - type: textarea
+    id: broke
+    attributes: { label: "What broke on the way?"}

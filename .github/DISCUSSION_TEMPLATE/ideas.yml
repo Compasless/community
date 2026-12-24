@@ -1,0 +1,8 @@
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: "What's the idea?"}
+    validations: { required: true }
+  - type: textarea
+    id: test
+    attributes: { label: "How would we know it worked?", description: "What would you measure, and what number would change your mind?" }

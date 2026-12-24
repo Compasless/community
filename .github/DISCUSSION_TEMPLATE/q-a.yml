@@ -1,0 +1,11 @@
+body:
+  - type: textarea
+    id: want
+    attributes: { label: "What are you trying to do?", description: "One or two lines. Beginners very welcome." }
+    validations: { required: true }
+  - type: textarea
+    id: happened
+    attributes: { label: "What happens instead?", description: "The command, and the last lines it printed. A photo is fine too." }
+  - type: input
+    id: where
+    attributes: { label: "What are you running it on?", placeholder: "Ubuntu 22.04, ROS 2 Humble, no robot" }
